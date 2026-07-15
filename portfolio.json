@@ -1,0 +1,16 @@
+[
+  {
+    "ticker": "TCS",
+    "quantity": 10,
+    "buyPrice": 3000.0,
+    "currentPrice": 2189.0,
+    "source": "Screener"
+  },
+  {
+    "ticker": "INFY",
+    "quantity": 20,
+    "buyPrice": 1400.0,
+    "currentPrice": 1076.0,
+    "source": "Screener"
+  }
+]
